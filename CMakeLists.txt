@@ -36,7 +36,9 @@ else()
 endif()
 
 add_compile_definitions(WATCH_OS_SHELL=1)
-add_compile_definitions(OPENAI_REALTIMEAPI="https://speech.fleming.ai/v1/realtime")
+# add_compile_definitions(OPENAI_REALTIMEAPI="https://speech.fleming.ai/v1/realtime")
+# add_compile_definitions(OPENAI_REALTIMEAPI="https://splashed-reverence-tinsmith.ngrok-free.dev/v1/realtime")
+add_compile_definitions(OPENAI_REALTIMEAPI="https://speech.techion.net/v1/realtime")
 
 # TURN credentials live in the assistant project's gitignored privateConfig.json.
 if(EXISTS "${OAI_ROOT}/privateConfig.json")
